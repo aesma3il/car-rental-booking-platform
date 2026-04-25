@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "QophaW8UoMw=",
+  "success": true,
+  "projectFilePath": "D:\\Portfolio\\car-rental-booking-platform\\CarRental.API\\CarRental.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abdul\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\abdul\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
